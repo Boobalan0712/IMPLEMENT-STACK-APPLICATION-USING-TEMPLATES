@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 #define SIZE 5
-int a,b,e;
+int a,b,e,in=3;
 int i,c,f,d,s;
 template<class type>
 class stack
@@ -100,6 +100,7 @@ int main()
                 switch(a)
                 {
                         case 1:
+                                in=3;
                                 i++;
                                 if(i!=2)
                                 {
@@ -114,6 +115,7 @@ int main()
                                 }
                                 break;
                         case 2:
+                                in=3;
                                 c++;
                                 if(c!=2)
                                 {
@@ -128,6 +130,7 @@ int main()
                                 }
                                 break;
                         case 3:
+                                in=3;
                                 f++;
                                 if(f!=2)
                                 {
@@ -142,6 +145,7 @@ int main()
                                 }
                                 break;
                         case 4:
+                                in=3;
                                 d++;
                                 if(d!=2)
                                 {
@@ -156,6 +160,7 @@ int main()
                                 }
                                 break;
                         case 5:
+                                in=3;
                                 s++;
                                 if(s!=2)
                                 {
@@ -172,6 +177,14 @@ int main()
                         case 6:
                                 cout<<endl<<"Thank You For Using Our Application..."<<endl<<endl;
                                 exit(0);
+                        default:
+                                in--;
+                                if(in==0)
+                                {
+                                        cout<<"Try Again Some Time Later...."<<endl<<endl;
+                                }
+                                cout<<endl<<"Please Enter Valid Choice..."<<endl;
+                                cout<<endl<<"You Have "<<in<<" Attempts Left..."<<endl<<endl;
                 }
         }
 }
