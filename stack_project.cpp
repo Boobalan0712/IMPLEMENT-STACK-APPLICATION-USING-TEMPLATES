@@ -181,7 +181,8 @@ int main()
                                 in--;
                                 if(in==0)
                                 {
-                                        cout<<"Try Again Some Time Later...."<<endl<<endl;
+                                        cout<<endl<<"Try Again Later...."<<endl<<endl;
+                                        exit(0);
                                 }
                                 cout<<endl<<"Please Enter Valid Choice..."<<endl;
                                 cout<<endl<<"You Have "<<in<<" Attempts Left..."<<endl<<endl;
